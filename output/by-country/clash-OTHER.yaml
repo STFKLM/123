@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - xiaohe
   type: vless
-  server: www.hltv.org
+  server: 104.25.240.209
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -20,33 +20,19 @@ proxies:
       Host: xx.jimobenpao.com
 - name: 🌐 其他地区 (Other) 02 - xiaohe
   type: vless
-  server: 188.114.98.0
-  port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xx.jimobenpao.com
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: xx.jimobenpao.com
-- name: 🌐 其他地区 (Other) 03 - xiaohe
-  type: vless
-  server: 104.17.70.206
+  server: 104.17.148.22
   port: 8443
-  uuid: bb92a111-892e-48a9-ab64-18e263edd643
+  uuid: 06f8e342-d637-490e-9cb4-f47e2a53563e
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: freenettunneling.sahanwickraramasinghe.tech
+  servername: tr63.msi-tech.ir
   network: ws
   ws-opts:
     path: /
     headers:
-      Host: freenettunneling.sahanwickraramasinghe.tech
-- name: 🌐 其他地区 (Other) 04 - xiaohe
+      Host: tr63.msi-tech.ir
+- name: 🌐 其他地区 (Other) 03 - xiaohe
   type: vless
   server: 104.16.180.112
   port: 443
@@ -60,20 +46,34 @@ proxies:
     path: /
     headers:
       Host: xx.jimobenpao.com
-- name: 🌐 其他地区 (Other) 05 - xiaohe
+- name: 🌐 其他地区 (Other) 04 - xiaohe
   type: vless
-  server: 172.67.156.147
+  server: icook.hk
   port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: jp3.yohototo.top
+  servername: xx.jimobenpao.com
   network: ws
   ws-opts:
-    path: /tyxyws?ed#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
+    path: /
     headers:
-      Host: jp3.yohototo.top
+      Host: xx.jimobenpao.com
+- name: 🌐 其他地区 (Other) 05 - xiaohe
+  type: vless
+  server: www.wto.org
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xx.jimobenpao.com
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
 proxy-groups:
 - name: PROXIES
   type: select
